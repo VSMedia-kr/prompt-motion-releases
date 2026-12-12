@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>사용법 · Prompt Motion | 벤처스퀘어</title>
+<meta name="description" content="실제 앱 화면을 따라 AI 모델 설정부터 모션 그래픽 제작과 MP4 저장까지 익혀 보세요.">
+<link rel="canonical" href="https://vsmedia-kr.github.io/prompt-motion-releases/guide/">
+<link rel="icon" href="../symbol-1e61ee38cfe9.png">
+<link rel="preload" href="../pretendard-9599f12fd42f.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site-f876400cab3e.css">
+<script src="../tour-91d375db54d4.js" defer></script>
+</head><body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header><div class="wrap"><a class="brand" href="../"><img src="../symbol-1e61ee38cfe9.png" width="36" height="36" alt="">Prompt Motion</a>
+<nav aria-label="메인 메뉴"><a href="../" >다운로드</a><a href="../guide/" aria-current="page">사용법</a></nav></div></header>
+<main id="main" class="wrap">
+    <div class="guide-head">
+      <div><div class="version"><i></i>Prompt Motion &nbsp; v1.2.0</div>
+      <h1>첫 모션 영상 만들기</h1></div>
+      <p>아래로 스크롤하며 앱 화면을 따라 해 보세요.</p>
+    </div>
+    <div class="tour">
+     <div class="chapters">
+       <section id="model" class="chapter" data-label="모델 선택">
+        <div class="text">
+          <span class="counter">01 <small>/ 06</small></span>
+          <h2>사용할 모델을 고르세요</h2><p>입력창 아래의 모델 이름을 누르세요. <b>AI 모델 설정</b>에서 서비스와 사용할 모델을 고른 뒤 <b>적용</b>을 누릅니다. Codex와 Claude Code는 모델 ID를 직접 입력할 수도 있어요.</p>
+          <aside>선택한 서비스의 CLI에 먼저 로그인하세요. 연결 없이 시작하려면 <b>기기 내 추천</b>을 직접 선택하세요.</aside>
+
+        </div>
+        <a class="frame" data-step="model" href="../model-83f0986dea9c.png" aria-label="모델 선택 화면 크게 보기" data-target="465,288,510,429" data-zoom="1.72">
+         <span class="camera"><img width="1440" height="960" src="../model-83f0986dea9c.png" alt="AI 모델 설정 창에서 서비스와 모델을 선택하는 모습">
+          <span class="focus"><span class="pointer"><svg aria-hidden="true" viewBox="0 0 32 37" width="32" height="37"><path fill="#c4ff48" stroke="#141d40" stroke-linejoin="round" stroke-width="2" d="M2 2 29 17 17 20 24 32 18 35 11 23 3 31Z"/></svg></span></span>
+         </span>
+         <span class="enlarge"><svg class="ico full" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg> 크게 보기</span>
+        </a>
+       </section><section id="brief" class="chapter" data-label="장면 설명">
+        <div class="text">
+          <span class="counter">02 <small>/ 06</small></span>
+          <h2>장면을 한 문장으로 적으세요</h2><p><b>새 모션</b>에 배경색, 화면에 들어갈 글자, 움직임을 적으세요. 비율과 길이를 고른 뒤 <b>Enter</b>를 누르면 세 가지 연출을 제안받을 수 있어요.</p>
+          <blockquote><b>입력 예시</b> 짙은 남색 배경 위로 푸른 별들이 궤도를 그리며 모여 “ORBIT”가 나타나는 6초 오프닝을 만들어 줘. 가로 16:9, 시원한 청록색 포인트를 넣어 줘.</blockquote>
+
+        </div>
+        <a class="frame" data-step="brief" href="../brief-073aa93d8df0.png" aria-label="장면 설명 화면 크게 보기" data-target="259,404,735,177" data-zoom="1.56">
+         <span class="camera"><img width="1440" height="960" src="../brief-073aa93d8df0.png" alt="장면 설명, 화면 비율과 영상 길이를 입력한 새 모션 화면">
+          <span class="focus"><span class="pointer"><svg aria-hidden="true" viewBox="0 0 32 37" width="32" height="37"><path fill="#c4ff48" stroke="#141d40" stroke-linejoin="round" stroke-width="2" d="M2 2 29 17 17 20 24 32 18 35 11 23 3 31Z"/></svg></span></span>
+         </span>
+         <span class="enlarge"><svg class="ico full" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg> 크게 보기</span>
+        </a>
+       </section><section id="suggestions" class="chapter" data-label="프롬프트 실행">
+        <div class="text">
+          <span class="counter">03 <small>/ 06</small></span>
+          <h2>마음에 드는 연출을 실행하세요</h2><p>세 가지 프롬프트를 비교해 보세요. 문구를 바꾸려면 펜 아이콘을 누르세요. 고른 제안에서 <b>실행</b>을 누르면 미리보기가 만들어집니다.</p>
+          <aside>구독 모델로 제안과 실행을 요청하면 설명과 참고 문안이 선택한 서비스로 전송되고 구독 사용량이 차감될 수 있어요.</aside>
+
+        </div>
+        <a class="frame" data-step="suggestions" href="../suggestions-34ec96f5e200.png" aria-label="프롬프트 실행 화면 크게 보기" data-target="258,242,723,216" data-zoom="1.64">
+         <span class="camera"><img width="1440" height="960" src="../suggestions-34ec96f5e200.png" alt="추천한 프롬프트와 각 문안의 실행 버튼">
+          <span class="focus"><span class="pointer"><svg aria-hidden="true" viewBox="0 0 32 37" width="32" height="37"><path fill="#c4ff48" stroke="#141d40" stroke-linejoin="round" stroke-width="2" d="M2 2 29 17 17 20 24 32 18 35 11 23 3 31Z"/></svg></span></span>
+         </span>
+         <span class="enlarge"><svg class="ico full" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg> 크게 보기</span>
+        </a>
+       </section><section id="preview" class="chapter" data-label="미리보기">
+        <div class="text">
+          <span class="counter">04 <small>/ 06</small></span>
+          <h2>움직임과 타이밍을 확인하세요</h2><p>오른쪽 <b>미리보기</b>에서 모션을 재생하세요. 재생 막대를 움직여 특정 순간에서 멈추거나 확대 버튼을 눌러 크게 볼 수 있어요.</p>
+          <blockquote><b>이어서 수정할 때</b> 마지막 장면에서 글자를 조금 더 오래 보여 줘.</blockquote>
+          <details class="demo"><summary><svg class="ico play" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" stroke="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 4 19 12 6 20Z"/></svg> ORBIT 예시 영상 보기 <span>6초</span></summary>
+          <video aria-label="앱에서 저장한 ORBIT 모션 예제" controls muted playsinline preload="none" width="1280" height="720" src="../orbit-afccd530204d.mp4"></video>
+          <p>앱에서 MP4로 저장한 6초 무음 영상입니다.</p></details>
+        </div>
+        <a class="frame" data-step="preview" href="../preview-0c18b2a35216.png" aria-label="미리보기 화면 크게 보기" data-target="1020,100,409,271" data-zoom="2.56">
+         <span class="camera"><img width="1440" height="960" src="../preview-0c18b2a35216.png" alt="실행 결과의 모션 그래픽과 미리보기 재생 막대">
+          <span class="focus"><span class="pointer"><svg aria-hidden="true" viewBox="0 0 32 37" width="32" height="37"><path fill="#c4ff48" stroke="#141d40" stroke-linejoin="round" stroke-width="2" d="M2 2 29 17 17 20 24 32 18 35 11 23 3 31Z"/></svg></span></span>
+         </span>
+         <span class="enlarge"><svg class="ico full" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg> 크게 보기</span>
+        </a>
+       </section><section id="export" class="chapter" data-label="영상 저장">
+        <div class="text">
+          <span class="counter">05 <small>/ 06</small></span>
+          <h2>영상을 파일로 저장하세요</h2><p>미리보기 아래에서 <b>MP4 저장</b> 또는 <b>WebM 저장</b>을 누르세요. 저장 위치를 정하고 작업이 끝날 때까지 앱을 열어 두세요.</p>
+          <aside>영상은 소리 없이 초당 24프레임으로 저장됩니다. MP4를 지원하지 않는 환경에서는 WebM을 선택하세요.</aside>
+
+        </div>
+        <a class="frame" data-step="export" href="../export-e23406d9bd89.png" aria-label="영상 저장 화면 크게 보기" data-target="1019,435,224,54" data-zoom="2.95">
+         <span class="camera"><img width="1440" height="960" src="../export-e23406d9bd89.png" alt="미리보기 아래 나란히 놓인 MP4 저장과 WebM 저장 버튼">
+          <span class="focus"><span class="pointer"><svg aria-hidden="true" viewBox="0 0 32 37" width="32" height="37"><path fill="#c4ff48" stroke="#141d40" stroke-linejoin="round" stroke-width="2" d="M2 2 29 17 17 20 24 32 18 35 11 23 3 31Z"/></svg></span></span>
+         </span>
+         <span class="enlarge"><svg class="ico full" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg> 크게 보기</span>
+        </a>
+       </section><section id="library" class="chapter" data-label="보관함과 복귀">
+        <div class="text">
+          <span class="counter">06 <small>/ 06</small></span>
+          <h2>보관함에서 다른 아이디어를 찾으세요</h2><p>왼쪽 <b>프롬프트 보관함</b>에는 244개의 예시가 있어요. 예시에서 마음에 드는 문안을 고르고 <b>이 문안으로 모션 만들기</b>를 누르세요.</p>
+          <aside>이전 작업을 이어가려면 <b>스튜디오로 돌아가기</b>를 누르세요.</aside>
+
+        </div>
+        <a class="frame" data-step="library" href="../library-98d29fcbc546.png" aria-label="보관함과 복귀 화면 크게 보기" data-target="84,5,184,54" data-zoom="2.5">
+         <span class="camera"><img width="1440" height="960" src="../library-98d29fcbc546.png" alt="프롬프트 보관함과 스튜디오로 돌아가기 버튼">
+          <span class="focus"><span class="pointer"><svg aria-hidden="true" viewBox="0 0 32 37" width="32" height="37"><path fill="#c4ff48" stroke="#141d40" stroke-linejoin="round" stroke-width="2" d="M2 2 29 17 17 20 24 32 18 35 11 23 3 31Z"/></svg></span></span>
+         </span>
+         <span class="enlarge"><svg class="ico full" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg> 크게 보기</span>
+        </a>
+       </section>
+     </div>
+     <div class="stage" hidden>
+      <div class="board"></div>
+      <div class="pager">
+       <span class="current" aria-live="polite"></span>
+       <nav aria-label="사용법 단계"><a href="#model" aria-label="01 모델 선택"></a><a href="#brief" aria-label="02 장면 설명"></a><a href="#suggestions" aria-label="03 프롬프트 실행"></a><a href="#preview" aria-label="04 미리보기"></a><a href="#export" aria-label="05 영상 저장"></a><a href="#library" aria-label="06 보관함과 복귀"></a></nav>
+       <button class="previous" aria-label="이전 단계"><svg class="ico prev" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+       <button class="next" aria-label="다음 단계"><svg class="ico next" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      </div>
+     </div>
+    </div>
+    <div class="end"><a href="../">앱 다운로드 <svg class="ico download" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a><a href="#main">처음으로 ↑</a></div>
+    <dialog aria-label="앱 화면 크게 보기"><button autofocus>닫기 <svg class="ico close" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 5l14 14M5 19 19 5"/></svg></button><img alt="" width="1440" height="960"></dialog>
+  </main>
+<footer><div class="wrap"><img src="../venture-square-6056042b4b3d.png" alt="벤처스퀘어" width="148" height="27">
+<a href="https://github.com/VSMedia-kr/prompt-motion-releases/releases/tag/v1.2.0">릴리즈 노트 <svg class="ico arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 19 19 5M5 5h14v14"/></svg></a></div></footer>
+</body></html>
